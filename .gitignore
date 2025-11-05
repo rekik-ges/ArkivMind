@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.env
+.venv/
+
+# OS / IDE
+.DS_Store
+.vscode/
+.idea/
+
+# Données projet (ignore tout sauf .gitkeep)
+data/**
+!data/.gitkeep
+reports/**
+!reports/.gitkeep
